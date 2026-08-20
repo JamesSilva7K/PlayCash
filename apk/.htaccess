@@ -1,0 +1,6 @@
+# Bloqueia acesso direto a qualquer arquivo nesta pasta
+# Todos os downloads devem passar pelo servidor seguro
+
+Options -Indexes
+Order deny,allow
+Deny from all

@@ -1,0 +1,49 @@
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ── Ambiente virtual ──────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Uploads (APKs e imagens dos leads) ───────
+bot/uploads/
+uploads/
+
+# ── Logs ─────────────────────────────────────
+bot/data/
+*.log
+
+# ── Variáveis de ambiente (NUNCA fazer push) ─
+.env
+.env.*
+*.env
+
+# ── Arquivos sensíveis ────────────────────────
+# ATENÇÃO: _vault.py e config.py têm dados encriptados (ok para push).
+# Adicione aqui qualquer arquivo com credenciais em plaintext.
+secrets.txt
+credentials.json
+service_account.json
+
+# ── IDE / OS ──────────────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ── Railway ───────────────────────────────────
+# Os segredos vão nas Variables do Railway, nunca aqui.
